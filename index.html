@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Builder Bento</title>
+  <link rel="stylesheet" href="builder.css">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>Builder Bento</h1>
+      <p class="muted">Tu peux creer ton Bento ici: une page de liens en blocs (bentos) avec texte, fond et taille personnalises.</p>
+
+      <div class="field">
+        <label for="theme">Theme couleur predefini</label>
+        <select id="theme">
+          <option value="clean">Clean</option>
+          <option value="dark">Dark</option>
+          <option value="auto">Auto (navigateur)</option>
+        </select>
+      </div>
+
+      <h2>Bentos</h2>
+      <div id="bando-list" class="bando-list"></div>
+
+      <h2>Export / Import</h2>
+      <div class="actions">
+        <button id="export-json" class="btn" type="button">Exporter Bento.zip</button>
+        <button id="import-json" class="btn" type="button">Importer Bento.zip</button>
+      </div>
+      <input id="import-json-file" type="file" accept="application/zip,.zip" hidden>
+    </section>
+
+    <section class="preview-wrap">
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="builder.js" defer></script>
+</body>
+</html>
